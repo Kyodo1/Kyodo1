@@ -1,6 +1,6 @@
 # Hola, soy Sebastián Segura 👋
 
-Licenciado en Astronomía (Universidad de Concepción) con diplomado en Applied Data Science (UAI). Trabajo en **AG Ingeniería** analizando el avance de obras eléctricas y busco aplicar ciencia de datos en investigación y en el área de la salud.
+Titulado Profesional en Astronomía (Universidad de Concepción) con diplomado en Applied Data Science (UAI). Trabajo en **AG Ingeniería** analizando el avance de obras eléctricas y busco aplicar ciencia de datos en investigación y en el área Empresarial, Tecnológica o de Salud.
 
 📍 Concepción, Chile
 
